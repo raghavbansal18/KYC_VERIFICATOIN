@@ -1,0 +1,36 @@
+# spring:
+#   # Local Development Configuration
+#   datasource:
+#     url: jdbc:postgresql://localhost:5433/kycdb
+#     username: postgres
+#     password: postgres
+#     hikari:
+#       minimum-idle: 2
+#       maximum-pool-size: 5
+  
+#   jpa:
+#     hibernate:
+#       ddl-auto: update
+#     show-sql: true
+#     properties:
+#       hibernate:
+#         format_sql: true
+#     open-in-view: true
+
+# # Enable Swagger UI in local
+# springdoc:
+#   api-docs:
+#     enabled: true
+#   swagger-ui:
+#     enabled: true
+
+# logging:
+#   level:
+#     com.yourcompany.kyc: DEBUG
+#     org.hibernate.SQL: DEBUG
+
+# # Server configuration for local
+# server:
+#   error:
+#     include-message: always
+#     include-stacktrace: on_param

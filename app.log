@@ -1,0 +1,2666 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------< tech.zeta:zea-opc-b05-kyc-raghav >------------------
+[INFO] Building zea-opc-b05-kyc-raghav 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.4.5:run (default-cli) > test-compile @ zea-opc-b05-kyc-raghav >>>
+Downloading from zeta-snapshots: https://artifactory.internal.ciaas.zetaapps.in/artifactory/zeta-libs-snapshot/com/googlecode/libphonenumber/libphonenumber/maven-metadata.xml
+[WARNING] Could not transfer metadata com.googlecode.libphonenumber:libphonenumber/maven-metadata.xml from/to zeta-snapshots (https://artifactory.internal.ciaas.zetaapps.in/artifactory/zeta-libs-snapshot): Connect to artifactory.internal.ciaas.zetaapps.in:443 [artifactory.internal.ciaas.zetaapps.in/10.91.12.127, artifactory.internal.ciaas.zetaapps.in/10.91.35.4, artifactory.internal.ciaas.zetaapps.in/10.91.19.98] failed: Connect timed out
+[WARNING] 1 problem was encountered while building the effective model for org.javassist:javassist:jar:3.18.2-GA during dependency collection step for project (use -X to see details)
+Downloading from zeta-snapshots: https://artifactory.internal.ciaas.zetaapps.in/artifactory/zeta-libs-snapshot/joda-time/joda-time/maven-metadata.xml
+[WARNING] Could not transfer metadata joda-time:joda-time/maven-metadata.xml from/to zeta-snapshots (https://artifactory.internal.ciaas.zetaapps.in/artifactory/zeta-libs-snapshot): Connect to artifactory.internal.ciaas.zetaapps.in:443 [artifactory.internal.ciaas.zetaapps.in/10.91.12.127, artifactory.internal.ciaas.zetaapps.in/10.91.35.4, artifactory.internal.ciaas.zetaapps.in/10.91.19.98] failed: Connect timed out
+[WARNING] 1 problem was encountered while building the effective model for org.javassist:javassist:jar:3.20.0-GA during dependency collection step for project (use -X to see details)
+[INFO] 
+[INFO] --- enforcer:3.0.0:enforce (enforce-no-snapshots) @ zea-opc-b05-kyc-raghav ---
+[INFO] 
+[INFO] --- git-changelog-maven-plugin:1.92:git-changelog (GenerateGitChangelogIgnoreCommitsOlderThan) @ zea-opc-b05-kyc-raghav ---
+[INFO] Extended variables:
+[INFO] #
+[INFO] # Wrote: /Users/raghavb/Desktop/zea-opc-b05-kyc-raghav/CHANGELOG.md
+[INFO] #
+[INFO] 
+[INFO] --- resources:3.2.0:resources (default-resources) @ zea-opc-b05-kyc-raghav ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] skip non existing resourceDirectory /Users/raghavb/Desktop/zea-opc-b05-kyc-raghav/src/main/db
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- compiler:3.10.1:compile (default-compile) @ zea-opc-b05-kyc-raghav ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.2.0:testResources (default-testResources) @ zea-opc-b05-kyc-raghav ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] Copying 1 resource
+[INFO] 
+[INFO] --- compiler:3.10.1:testCompile (default-testCompile) @ zea-opc-b05-kyc-raghav ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] <<< spring-boot:3.4.5:run (default-cli) < test-compile @ zea-opc-b05-kyc-raghav <<<
+[INFO] 
+[WARNING] com.googlecode.libphonenumber:libphonenumber/maven-metadata.xml failed to transfer from https://artifactory.internal.ciaas.zetaapps.in/artifactory/zeta-libs-snapshot during a previous attempt. This failure was cached in the local repository and resolution will not be reattempted until the update interval of zeta-snapshots has elapsed or updates are forced. Original error: Could not transfer metadata com.googlecode.libphonenumber:libphonenumber/maven-metadata.xml from/to zeta-snapshots (https://artifactory.internal.ciaas.zetaapps.in/artifactory/zeta-libs-snapshot): Connect to artifactory.internal.ciaas.zetaapps.in:443 [artifactory.internal.ciaas.zetaapps.in/10.91.12.127, artifactory.internal.ciaas.zetaapps.in/10.91.35.4, artifactory.internal.ciaas.zetaapps.in/10.91.19.98] failed: Connect timed out
+[WARNING] joda-time:joda-time/maven-metadata.xml failed to transfer from https://artifactory.internal.ciaas.zetaapps.in/artifactory/zeta-libs-snapshot during a previous attempt. This failure was cached in the local repository and resolution will not be reattempted until the update interval of zeta-snapshots has elapsed or updates are forced. Original error: Could not transfer metadata joda-time:joda-time/maven-metadata.xml from/to zeta-snapshots (https://artifactory.internal.ciaas.zetaapps.in/artifactory/zeta-libs-snapshot): Connect to artifactory.internal.ciaas.zetaapps.in:443 [artifactory.internal.ciaas.zetaapps.in/10.91.12.127, artifactory.internal.ciaas.zetaapps.in/10.91.35.4, artifactory.internal.ciaas.zetaapps.in/10.91.19.98] failed: Connect timed out
+[INFO] 
+[INFO] --- spring-boot:3.4.5:run (default-cli) @ zea-opc-b05-kyc-raghav ---
+[INFO] Attaching agents: []
+2026-01-11T20:59:19.736226Z restartedMain WARN Could not find log4Olympus2.xml file in search directories: [null, null, /Users/raghavb/Desktop/zea-opc-b05-kyc-raghav, /Users/raghavb]
+2026-01-11T20:59:19.737206Z restartedMain INFO Using environment based static log config for dev
+2026-01-11T20:59:19.765439Z restartedMain WARN Initializing dynamic log4Olympus config with inputs => directoryPath [ /app/dynamicL4O2Config ], pollInterval [ 10000 ], loggerPrefix [ log4olympus ], rootLoggerName [ root ]
+[DynamicLogConfigHandler] => Skipping init of setup for processing dynamic log level config due to missing directory at path [ /app/dynamicL4O2Config ]. Provision the directory at the specified path and restart your application to fix it.
+2026-01-11T20:59:19.768494Z restartedMain WARN Failed to process dynamic log level config due to no directory at path [ /app/dynamicL4O2Config ]
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.5)
+
+2026-01-12T02:29:20.033+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.ZeaOpcB05KycRaghavApplication    : Starting ZeaOpcB05KycRaghavApplication using Java 17.0.17 with PID 6788 (/Users/raghavb/Desktop/zea-opc-b05-kyc-raghav/target/classes started by raghavb in /Users/raghavb/Desktop/zea-opc-b05-kyc-raghav)
+2026-01-12T02:29:20.033+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.ZeaOpcB05KycRaghavApplication    : The following 1 profile is active: "local"
+2026-01-12T02:29:20.067+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-12T02:29:20.067+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-01-12T02:29:20.645+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-12T02:29:20.804+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 153 ms. Found 6 JPA repository interfaces.
+2026-01-12T02:29:21.832+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port 8080 (http)
+2026-01-12T02:29:21.840+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2026-01-12T02:29:21.840+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/10.1.47]
+2026-01-12T02:29:21.876+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2026-01-12T02:29:21.876+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1809 ms
+2026-01-12T02:29:22.087+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-12T02:29:22.138+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.h.Version                              : HHH000412: Hibernate ORM core version 6.6.13.Final
+2026-01-12T02:29:22.166+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.h.c.i.RegionFactoryInitiator           : HHH000026: Second-level cache disabled
+2026-01-12T02:29:22.266+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.z.h.HikariDataSource                   : KYC-HikariPool - Starting...
+2026-01-12T02:29:22.387+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.z.h.p.HikariPool                       : KYC-HikariPool - Added connection org.postgresql.jdbc.PgConnection@2abe8650
+2026-01-12T02:29:22.387+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.z.h.HikariDataSource                   : KYC-HikariPool - Start completed.
+2026-01-12T02:29:22.412+05:30  WARN [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.h.o.deprecation                        : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-12T02:29:22.426+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.h.o.c.pooling                          : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (KYC-HikariPool)']
+	Database driver: undefined/unknown
+	Database version: 18.1
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-12T02:29:22.589+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-12T02:29:23.309+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: 
+    set client_min_messages = WARNING
+Hibernate: 
+    alter table if exists audit_logs 
+       drop constraint if exists FKonjalmr7kf8970g8gu7ymueer
+Hibernate: 
+    alter table if exists audit_logs 
+       drop constraint if exists FKf2ys6m656lq6fc3oabtem79tf
+Hibernate: 
+    alter table if exists documents 
+       drop constraint if exists FK1ugacya4ssi0ilf8a9tjycgs6
+Hibernate: 
+    alter table if exists documents 
+       drop constraint if exists FKjil9pdik8o8ux9i24cq87q8yq
+Hibernate: 
+    alter table if exists notifications 
+       drop constraint if exists FK9y21adhxn0ayjhfocscqox7bh
+Hibernate: 
+    alter table if exists notifications 
+       drop constraint if exists FK1h762etdt3hyr179rtbe9e1dy
+Hibernate: 
+    alter table if exists verification_comments 
+       drop constraint if exists FKpyj4g79s594u2oefynclgs58m
+Hibernate: 
+    alter table if exists verification_comments 
+       drop constraint if exists FKk7owp7oannmnvijna2mojoryd
+Hibernate: 
+    alter table if exists verification_requests 
+       drop constraint if exists FKfg7svucv1bau4ebql08416fkq
+Hibernate: 
+    alter table if exists verification_requests 
+       drop constraint if exists FKjlwplj63oujukovjmuh4ghraa
+Hibernate: 
+    alter table if exists verification_requests 
+       drop constraint if exists FKh5s038y1fw9jhsg9io5391y3d
+Hibernate: 
+    alter table if exists verification_requests 
+       drop constraint if exists FKgec4yh8rpqsxc4x86wgecxyfd
+Hibernate: 
+    alter table if exists verification_requests 
+       drop constraint if exists FKc3ceyu9gjwhxrsipnqekgltnq
+Hibernate: 
+    alter table if exists verification_requests 
+       drop constraint if exists FKiox877j9vw2p01gn068rsnk32
+Hibernate: 
+    drop table if exists audit_logs cascade
+Hibernate: 
+    drop table if exists documents cascade
+Hibernate: 
+    drop table if exists notifications cascade
+Hibernate: 
+    drop table if exists users cascade
+Hibernate: 
+    drop table if exists verification_comments cascade
+Hibernate: 
+    drop table if exists verification_requests cascade
+Hibernate: 
+    create table audit_logs (
+        created_at timestamp(6) not null,
+        id bigint generated by default as identity,
+        performed_by bigint not null,
+        verification_request_id bigint not null,
+        action_type varchar(255) not null,
+        new_status varchar(255),
+        previous_status varchar(255),
+        remarks TEXT,
+        primary key (id)
+    )
+Hibernate: 
+    create table documents (
+        file_size bigint,
+        id bigint generated by default as identity,
+        uploaded_at timestamp(6) not null,
+        uploaded_by bigint not null,
+        verification_request_id bigint not null,
+        document_type varchar(50) not null check (document_type in ('AADHAAR','PAN','PASSPORT','DRIVING_LICENSE','VOTER_ID','OTHER')),
+        file_extension varchar(50),
+        content_type varchar(100),
+        document_name varchar(255) not null,
+        folder_name varchar(255),
+        storage_object_name varchar(255),
+        primary key (id)
+    )
+Hibernate: 
+    create table notifications (
+        is_read boolean,
+        sent boolean,
+        created_at timestamp(6) not null,
+        id bigint generated by default as identity,
+        user_id bigint not null,
+        verification_request_id bigint,
+        message TEXT not null,
+        subject varchar(255),
+        primary key (id)
+    )
+Hibernate: 
+    create table users (
+        created_at timestamp(6),
+        id bigint generated by default as identity,
+        updated_at timestamp(6),
+        role varchar(50) not null check (role in ('CUSTOMER','VERIFICATION_OFFICER','VERIFICATION_REQUESTOR','ADMIN')),
+        name varchar(100) not null,
+        auth_profile_id varchar(255) unique,
+        email varchar(255) not null unique,
+        mobile varchar(255) unique,
+        primary key (id)
+    )
+Hibernate: 
+    create table verification_comments (
+        commented_by bigint not null,
+        created_at timestamp(6) not null,
+        id bigint generated by default as identity,
+        updated_at timestamp(6),
+        verification_request_id bigint not null,
+        comment_text TEXT not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table verification_requests (
+        resubmission_count integer not null,
+        created_at timestamp(6) not null,
+        created_by_id bigint not null,
+        customer_id bigint not null,
+        first_approval_date timestamp(6),
+        first_approved_by bigint,
+        first_officer_id bigint,
+        id bigint generated by default as identity,
+        second_approval_date timestamp(6),
+        second_approved_by bigint,
+        second_officer_id bigint,
+        updated_at timestamp(6),
+        status varchar(50) not null check (status in ('PENDING','IN_REVIEW','FIRST_APPROVED','APPROVED','REJECTED','RESUBMIT')),
+        additional_details TEXT,
+        rejection_reason TEXT,
+        primary key (id)
+    )
+Hibernate: 
+    alter table if exists audit_logs 
+       add constraint FKonjalmr7kf8970g8gu7ymueer 
+       foreign key (performed_by) 
+       references users
+Hibernate: 
+    alter table if exists audit_logs 
+       add constraint FKf2ys6m656lq6fc3oabtem79tf 
+       foreign key (verification_request_id) 
+       references verification_requests
+Hibernate: 
+    alter table if exists documents 
+       add constraint FK1ugacya4ssi0ilf8a9tjycgs6 
+       foreign key (uploaded_by) 
+       references users
+Hibernate: 
+    alter table if exists documents 
+       add constraint FKjil9pdik8o8ux9i24cq87q8yq 
+       foreign key (verification_request_id) 
+       references verification_requests
+Hibernate: 
+    alter table if exists notifications 
+       add constraint FK9y21adhxn0ayjhfocscqox7bh 
+       foreign key (user_id) 
+       references users
+Hibernate: 
+    alter table if exists notifications 
+       add constraint FK1h762etdt3hyr179rtbe9e1dy 
+       foreign key (verification_request_id) 
+       references verification_requests
+Hibernate: 
+    alter table if exists verification_comments 
+       add constraint FKpyj4g79s594u2oefynclgs58m 
+       foreign key (commented_by) 
+       references users
+Hibernate: 
+    alter table if exists verification_comments 
+       add constraint FKk7owp7oannmnvijna2mojoryd 
+       foreign key (verification_request_id) 
+       references verification_requests
+Hibernate: 
+    alter table if exists verification_requests 
+       add constraint FKfg7svucv1bau4ebql08416fkq 
+       foreign key (created_by_id) 
+       references users
+Hibernate: 
+    alter table if exists verification_requests 
+       add constraint FKjlwplj63oujukovjmuh4ghraa 
+       foreign key (customer_id) 
+       references users
+Hibernate: 
+    alter table if exists verification_requests 
+       add constraint FKh5s038y1fw9jhsg9io5391y3d 
+       foreign key (first_approved_by) 
+       references users
+Hibernate: 
+    alter table if exists verification_requests 
+       add constraint FKgec4yh8rpqsxc4x86wgecxyfd 
+       foreign key (first_officer_id) 
+       references users
+Hibernate: 
+    alter table if exists verification_requests 
+       add constraint FKc3ceyu9gjwhxrsipnqekgltnq 
+       foreign key (second_approved_by) 
+       references users
+Hibernate: 
+    alter table if exists verification_requests 
+       add constraint FKiox877j9vw2p01gn068rsnk32 
+       foreign key (second_officer_id) 
+       references users
+2026-01-12T02:29:23.516+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-12T02:29:23.807+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.s.d.j.r.q.QueryEnhancerFactory         : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-12T02:29:24.564+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.MinioConfig                    : Initializing MinIO client with URL: http://localhost:9000
+2026-01-12T02:29:24.774+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.s.i.MinioServiceImpl             : MinIO bucket already exists: my-bucket
+2026-01-12T02:29:24.790+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.u.DocumentEncryptionUtil         : Document encryption initialized with AES-256-GCM
+2026-01-12T02:29:25.609+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-01-12T02:29:25.616+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.s.b.a.e.w.EndpointLinksResolver        : Exposing 4 endpoints beneath base path '/actuator'
+2026-01-12T02:29:25.681+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port 8080 (http) with context path '/'
+2026-01-12T02:29:25.693+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.ZeaOpcB05KycRaghavApplication    : Started ZeaOpcB05KycRaghavApplication in 6.02 seconds (process running for 11.611)
+2026-01-12T02:29:25.698+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : === Loading initial test data ===
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.auth_profile_id=?
+Hibernate: 
+    insert 
+    into
+        users
+        (auth_profile_id, created_at, email, mobile, name, role, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-01-12T02:29:25.881+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : Admin user created/exists with ID: 1
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.auth_profile_id=?
+Hibernate: 
+    insert 
+    into
+        users
+        (auth_profile_id, created_at, email, mobile, name, role, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-01-12T02:29:25.886+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : Verification Requestor created/exists with ID: 2
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.auth_profile_id=?
+Hibernate: 
+    insert 
+    into
+        users
+        (auth_profile_id, created_at, email, mobile, name, role, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-01-12T02:29:25.890+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : Verification Officer 1 created/exists with ID: 3
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.auth_profile_id=?
+Hibernate: 
+    insert 
+    into
+        users
+        (auth_profile_id, created_at, email, mobile, name, role, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-01-12T02:29:25.895+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : Verification Officer 2 created/exists with ID: 4
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.auth_profile_id=?
+Hibernate: 
+    insert 
+    into
+        users
+        (auth_profile_id, created_at, email, mobile, name, role, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-01-12T02:29:25.900+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : Customer 1 created/exists with ID: 5
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.auth_profile_id=?
+Hibernate: 
+    insert 
+    into
+        users
+        (auth_profile_id, created_at, email, mobile, name, role, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-01-12T02:29:25.904+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : Customer 2 created/exists with ID: 6
+2026-01-12T02:29:25.904+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : === Test data loading complete ===
+2026-01-12T02:29:25.904+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : 
+2026-01-12T02:29:25.904+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : === TEST USER IDs ===
+2026-01-12T02:29:25.904+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : Admin ID: 1
+2026-01-12T02:29:25.904+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : Requestor ID: 2
+2026-01-12T02:29:25.904+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : Officer 1 ID: 3
+2026-01-12T02:29:25.904+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : Officer 2 ID: 4
+2026-01-12T02:29:25.904+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : Customer 1 ID: 5
+2026-01-12T02:29:25.904+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : Customer 2 ID: 6
+2026-01-12T02:29:25.904+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : =====================
+2026-01-12T02:29:25.904+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : 
+2026-01-12T02:29:25.904+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : Swagger UI available at: http://localhost:8080/api/v1/ui
+2026-01-12T02:29:39.634+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-1] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-12T02:29:39.635+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2026-01-12T02:29:39.636+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Completed initialization in 1 ms
+2026-01-12T02:29:39.637+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-1] c.y.k.d.c.RequestLoggingFilter           : [60cea3d5] GET /actuator/health - Started
+2026-01-12T02:29:39.708+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-1] c.y.k.d.c.RequestLoggingFilter           : [60cea3d5] GET /actuator/health - Completed with status 200 in 71ms
+2026-01-12T02:30:03.717+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-3] c.y.k.d.c.RequestLoggingFilter           : [351f116e] POST /api/v1/verifications - Started
+2026-01-12T02:30:03.722+05:30 ERROR [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-3] c.y.k.d.e.GlobalExceptionHandler         : 💥 Internal Server Error: 
+
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource api/v1/verifications.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.47.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.47.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at com.yourcompany.kyc.document.config.RequestLoggingFilter.doFilterInternal(RequestLoggingFilter.java:51) ~[classes/:?]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:90) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1776) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:975) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:493) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at java.base/java.lang.Thread.run(Thread.java:840) [?:?]
+
+2026-01-12T02:30:03.728+05:30  WARN [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-3] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource api/v1/verifications.]
+2026-01-12T02:30:03.728+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-3] c.y.k.d.c.RequestLoggingFilter           : [351f116e] POST /api/v1/verifications - Completed with status 500 in 11ms
+2026-01-12T02:30:10.407+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-4] c.y.k.d.c.RequestLoggingFilter           : [2c383497] POST /api/v1/verifications - Started
+2026-01-12T02:30:10.409+05:30 ERROR [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-4] c.y.k.d.e.GlobalExceptionHandler         : 💥 Internal Server Error: 
+
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource api/v1/verifications.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.47.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.47.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at com.yourcompany.kyc.document.config.RequestLoggingFilter.doFilterInternal(RequestLoggingFilter.java:51) ~[classes/:?]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:90) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1776) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:975) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:493) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at java.base/java.lang.Thread.run(Thread.java:840) [?:?]
+
+2026-01-12T02:30:10.410+05:30  WARN [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-4] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource api/v1/verifications.]
+2026-01-12T02:30:10.410+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-4] c.y.k.d.c.RequestLoggingFilter           : [2c383497] POST /api/v1/verifications - Completed with status 500 in 3ms
+2026-01-12T02:30:17.224+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-5] c.y.k.d.c.RequestLoggingFilter           : [6be050be] GET /v3/api-docs - Started
+2026-01-12T02:30:17.934+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-5] o.s.a.AbstractOpenApiResource            : Init duration for springdoc-openapi is: 703 ms
+2026-01-12T02:30:17.948+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-5] c.y.k.d.c.RequestLoggingFilter           : [6be050be] GET /v3/api-docs - Completed with status 200 in 724ms
+2026-01-12T02:30:24.679+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-6] c.y.k.d.c.RequestLoggingFilter           : [1d00526d] POST /api/v1/requestor/verification - Started
+2026-01-12T02:30:24.681+05:30 ERROR [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-6] c.y.k.d.e.GlobalExceptionHandler         : 🔑 Missing Required Header: 'X-Requestor-Id' is required for this request
+2026-01-12T02:30:24.682+05:30  WARN [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-6] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.bind.MissingRequestHeaderException: Required request header 'X-Requestor-Id' for method parameter type Long is not present]
+2026-01-12T02:30:24.682+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-6] c.y.k.d.c.RequestLoggingFilter           : [1d00526d] POST /api/v1/requestor/verification - Completed with status 400 in 3ms
+2026-01-12T02:30:29.968+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-7] c.y.k.d.c.RequestLoggingFilter           : [0ff754b3] POST /api/v1/requestor/verification - Started
+2026-01-12T02:30:29.994+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-7] .y.k.d.c.VerificationRequestorController : Creating verification request for customer ID: 5 by requestor ID: 2
+2026-01-12T02:30:29.997+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-1] c.y.k.d.s.i.VerificationServiceImpl      : Creating verification request for customer ID: 5 by requestor ID: 2
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-01-12T02:30:30.004+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-7] c.y.k.d.c.RequestLoggingFilter           : [0ff754b3] POST /api/v1/requestor/verification - Completed with status 200 in 36ms
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+Hibernate: 
+    select
+        count(vr1_0.id) 
+    from
+        verification_requests vr1_0 
+    join
+        users c1_0 
+            on c1_0.id=vr1_0.customer_id 
+    where
+        c1_0.id=? 
+        and vr1_0.created_at between ? and ?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+Hibernate: 
+    insert 
+    into
+        verification_requests
+        (additional_details, created_at, created_by_id, customer_id, first_approval_date, first_approved_by, first_officer_id, rejection_reason, resubmission_count, second_approval_date, second_approved_by, second_officer_id, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-01-12T02:30:30.020+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-1] c.y.k.d.s.i.VerificationServiceImpl      : Verification request created with ID: 1
+2026-01-12T02:30:30.021+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-2] c.y.k.d.s.i.AuditLogServiceImpl          : Logging audit action: CREATE for verification ID: 1 by user ID: 2
+2026-01-12T02:30:30.021+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-3] c.y.k.d.s.i.NotificationServiceImpl      : Notifying officer 3 about assignment for verification 1
+2026-01-12T02:30:30.021+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-3] c.y.k.d.s.i.NotificationServiceImpl      : Creating notification for user ID: 3
+2026-01-12T02:30:30.021+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-4] c.y.k.d.s.i.NotificationServiceImpl      : Notifying officer 4 about assignment for verification 1
+2026-01-12T02:30:30.021+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-4] c.y.k.d.s.i.NotificationServiceImpl      : Creating notification for user ID: 4
+Hibernate: 
+    insert 
+    into
+        notifications
+        (created_at, is_read, message, sent, subject, user_id, verification_request_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        audit_logs
+        (action_type, created_at, new_status, performed_by, previous_status, remarks, verification_request_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        notifications
+        (created_at, is_read, message, sent, subject, user_id, verification_request_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-01-12T02:30:39.844+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [io-8080-exec-10] c.y.k.d.c.RequestLoggingFilter           : [56717fb7] POST /api/v1/verifications/1/documents - Started
+2026-01-12T02:30:39.854+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [io-8080-exec-10] c.y.k.d.c.DocumentController             : Upload request: user=5, verification=1, files=1
+2026-01-12T02:30:39.855+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [io-8080-exec-10] c.y.k.d.c.RequestLoggingFilter           : [56717fb7] POST /api/v1/verifications/1/documents - Completed with status 200 in 11ms
+2026-01-12T02:30:39.855+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-5] c.y.k.d.s.i.DocumentServiceImpl          : Processing upload: user=5, verification=1, files=1
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+Hibernate: 
+    select
+        vr1_0.id,
+        vr1_0.additional_details,
+        vr1_0.created_at,
+        vr1_0.created_by_id,
+        cb1_0.id,
+        cb1_0.auth_profile_id,
+        cb1_0.created_at,
+        cb1_0.email,
+        cb1_0.mobile,
+        cb1_0.name,
+        cb1_0.role,
+        cb1_0.updated_at,
+        vr1_0.customer_id,
+        c1_0.id,
+        c1_0.auth_profile_id,
+        c1_0.created_at,
+        c1_0.email,
+        c1_0.mobile,
+        c1_0.name,
+        c1_0.role,
+        c1_0.updated_at,
+        vr1_0.first_approval_date,
+        fab1_0.id,
+        fab1_0.auth_profile_id,
+        fab1_0.created_at,
+        fab1_0.email,
+        fab1_0.mobile,
+        fab1_0.name,
+        fab1_0.role,
+        fab1_0.updated_at,
+        fo1_0.id,
+        fo1_0.auth_profile_id,
+        fo1_0.created_at,
+        fo1_0.email,
+        fo1_0.mobile,
+        fo1_0.name,
+        fo1_0.role,
+        fo1_0.updated_at,
+        vr1_0.rejection_reason,
+        vr1_0.resubmission_count,
+        vr1_0.second_approval_date,
+        sab1_0.id,
+        sab1_0.auth_profile_id,
+        sab1_0.created_at,
+        sab1_0.email,
+        sab1_0.mobile,
+        sab1_0.name,
+        sab1_0.role,
+        sab1_0.updated_at,
+        so1_0.id,
+        so1_0.auth_profile_id,
+        so1_0.created_at,
+        so1_0.email,
+        so1_0.mobile,
+        so1_0.name,
+        so1_0.role,
+        so1_0.updated_at,
+        vr1_0.status,
+        vr1_0.updated_at 
+    from
+        verification_requests vr1_0 
+    join
+        users cb1_0 
+            on cb1_0.id=vr1_0.created_by_id 
+    join
+        users c1_0 
+            on c1_0.id=vr1_0.customer_id 
+    left join
+        users fab1_0 
+            on fab1_0.id=vr1_0.first_approved_by 
+    left join
+        users fo1_0 
+            on fo1_0.id=vr1_0.first_officer_id 
+    left join
+        users sab1_0 
+            on sab1_0.id=vr1_0.second_approved_by 
+    left join
+        users so1_0 
+            on so1_0.id=vr1_0.second_officer_id 
+    where
+        vr1_0.id=?
+2026-01-12T02:30:39.862+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-5] c.y.k.d.s.i.DocumentServiceImpl          : === UPLOAD PERMISSION CHECK ===
+2026-01-12T02:30:39.862+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-5] c.y.k.d.s.i.DocumentServiceImpl          : User: id=5, role=CUSTOMER
+2026-01-12T02:30:39.862+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-5] c.y.k.d.s.i.DocumentServiceImpl          : Verification: id=1, customer=com.yourcompany.kyc.document.entity.User@418a924
+2026-01-12T02:30:39.862+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-5] c.y.k.d.s.i.DocumentServiceImpl          : Customer from verification: id=5, class=com.yourcompany.kyc.document.entity.User
+2026-01-12T02:30:39.862+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-5] c.y.k.d.s.i.DocumentServiceImpl          : Checking CUSTOMER permission: user.id=5, verification.customer.id=5
+2026-01-12T02:30:39.862+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-5] c.y.k.d.s.i.DocumentServiceImpl          : Are they equal? true
+2026-01-12T02:30:39.862+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-5] c.y.k.d.s.i.DocumentServiceImpl          : Permission GRANTED for customer
+2026-01-12T02:30:39.865+05:30  WARN [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-1] c.y.k.d.e.GlobalExceptionHandler         : 📎 Invalid File Type: Invalid file type for 'test-doc.txt': 'txt'. Allowed types: [jpeg, png, pdf, jpg]
+2026-01-12T02:30:39.865+05:30  WARN [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.yourcompany.kyc.document.exception.InvalidFileTypeException: Invalid file type for 'test-doc.txt': 'txt'. Allowed types: [jpeg, png, pdf, jpg]]
+2026-01-12T02:30:48.051+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-2] c.y.k.d.c.RequestLoggingFilter           : [f45ab9fa] POST /api/v1/verifications/1/documents - Started
+2026-01-12T02:30:48.053+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-2] c.y.k.d.c.DocumentController             : Upload request: user=5, verification=1, files=1
+2026-01-12T02:30:48.053+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-2] c.y.k.d.c.RequestLoggingFilter           : [f45ab9fa] POST /api/v1/verifications/1/documents - Completed with status 200 in 2ms
+2026-01-12T02:30:48.054+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-1] c.y.k.d.s.i.DocumentServiceImpl          : Processing upload: user=5, verification=1, files=1
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+Hibernate: 
+    select
+        vr1_0.id,
+        vr1_0.additional_details,
+        vr1_0.created_at,
+        vr1_0.created_by_id,
+        cb1_0.id,
+        cb1_0.auth_profile_id,
+        cb1_0.created_at,
+        cb1_0.email,
+        cb1_0.mobile,
+        cb1_0.name,
+        cb1_0.role,
+        cb1_0.updated_at,
+        vr1_0.customer_id,
+        c1_0.id,
+        c1_0.auth_profile_id,
+        c1_0.created_at,
+        c1_0.email,
+        c1_0.mobile,
+        c1_0.name,
+        c1_0.role,
+        c1_0.updated_at,
+        vr1_0.first_approval_date,
+        fab1_0.id,
+        fab1_0.auth_profile_id,
+        fab1_0.created_at,
+        fab1_0.email,
+        fab1_0.mobile,
+        fab1_0.name,
+        fab1_0.role,
+        fab1_0.updated_at,
+        fo1_0.id,
+        fo1_0.auth_profile_id,
+        fo1_0.created_at,
+        fo1_0.email,
+        fo1_0.mobile,
+        fo1_0.name,
+        fo1_0.role,
+        fo1_0.updated_at,
+        vr1_0.rejection_reason,
+        vr1_0.resubmission_count,
+        vr1_0.second_approval_date,
+        sab1_0.id,
+        sab1_0.auth_profile_id,
+        sab1_0.created_at,
+        sab1_0.email,
+        sab1_0.mobile,
+        sab1_0.name,
+        sab1_0.role,
+        sab1_0.updated_at,
+        so1_0.id,
+        so1_0.auth_profile_id,
+        so1_0.created_at,
+        so1_0.email,
+        so1_0.mobile,
+        so1_0.name,
+        so1_0.role,
+        so1_0.updated_at,
+        vr1_0.status,
+        vr1_0.updated_at 
+    from
+        verification_requests vr1_0 
+    join
+        users cb1_0 
+            on cb1_0.id=vr1_0.created_by_id 
+    join
+        users c1_0 
+            on c1_0.id=vr1_0.customer_id 
+    left join
+        users fab1_0 
+            on fab1_0.id=vr1_0.first_approved_by 
+    left join
+        users fo1_0 
+            on fo1_0.id=vr1_0.first_officer_id 
+    left join
+        users sab1_0 
+            on sab1_0.id=vr1_0.second_approved_by 
+    left join
+        users so1_0 
+            on so1_0.id=vr1_0.second_officer_id 
+    where
+        vr1_0.id=?
+2026-01-12T02:30:48.058+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-1] c.y.k.d.s.i.DocumentServiceImpl          : === UPLOAD PERMISSION CHECK ===
+2026-01-12T02:30:48.058+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-1] c.y.k.d.s.i.DocumentServiceImpl          : User: id=5, role=CUSTOMER
+2026-01-12T02:30:48.058+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-1] c.y.k.d.s.i.DocumentServiceImpl          : Verification: id=1, customer=com.yourcompany.kyc.document.entity.User@425e21e4
+2026-01-12T02:30:48.058+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-1] c.y.k.d.s.i.DocumentServiceImpl          : Customer from verification: id=5, class=com.yourcompany.kyc.document.entity.User
+2026-01-12T02:30:48.058+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-1] c.y.k.d.s.i.DocumentServiceImpl          : Checking CUSTOMER permission: user.id=5, verification.customer.id=5
+2026-01-12T02:30:48.058+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-1] c.y.k.d.s.i.DocumentServiceImpl          : Are they equal? true
+2026-01-12T02:30:48.058+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-1] c.y.k.d.s.i.DocumentServiceImpl          : Permission GRANTED for customer
+2026-01-12T02:30:48.075+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-1] c.y.k.d.s.i.MinioServiceImpl             : File uploaded successfully to MinIO: 5_1/244f7c3f-9172-4d01-a142-95dcfaa2d8dd_test-doc.pdf
+Hibernate: 
+    insert 
+    into
+        documents
+        (content_type, document_name, document_type, file_extension, file_size, folder_name, storage_object_name, uploaded_at, uploaded_by, verification_request_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-01-12T02:30:48.080+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-1] c.y.k.d.s.i.DocumentServiceImpl          : Status changed from PENDING to IN_REVIEW for verification 1
+2026-01-12T02:30:48.080+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-1] c.y.k.d.s.i.DocumentServiceImpl          : Successfully uploaded 1 documents for verification 1
+2026-01-12T02:30:48.080+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-4] c.y.k.d.s.i.NotificationServiceImpl      : Notifying officer 3 about document upload for verification 1
+2026-01-12T02:30:48.080+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-3] c.y.k.d.s.i.AuditLogServiceImpl          : Logging audit action: DOCUMENT_UPLOAD for verification ID: 1 by user ID: 5
+2026-01-12T02:30:48.080+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-4] c.y.k.d.s.i.NotificationServiceImpl      : Creating notification for user ID: 3
+Hibernate: 
+    insert 
+    into
+        notifications
+        (created_at, is_read, message, sent, subject, user_id, verification_request_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        audit_logs
+        (action_type, created_at, new_status, performed_by, previous_status, remarks, verification_request_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    update
+        verification_requests 
+    set
+        additional_details=?,
+        created_by_id=?,
+        customer_id=?,
+        first_approval_date=?,
+        first_approved_by=?,
+        first_officer_id=?,
+        rejection_reason=?,
+        resubmission_count=?,
+        second_approval_date=?,
+        second_approved_by=?,
+        second_officer_id=?,
+        status=?,
+        updated_at=? 
+    where
+        id=?
+2026-01-12T02:30:59.667+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-5] c.y.k.d.c.RequestLoggingFilter           : [507a018c] POST /api/v1/verifications/1/documents - Started
+2026-01-12T02:30:59.668+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-5] c.y.k.d.c.DocumentController             : Upload request: user=5, verification=1, files=1
+2026-01-12T02:30:59.668+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-5] c.y.k.d.c.RequestLoggingFilter           : [507a018c] POST /api/v1/verifications/1/documents - Completed with status 200 in 2ms
+2026-01-12T02:30:59.668+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-2] c.y.k.d.s.i.DocumentServiceImpl          : Processing upload: user=5, verification=1, files=1
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+Hibernate: 
+    select
+        vr1_0.id,
+        vr1_0.additional_details,
+        vr1_0.created_at,
+        vr1_0.created_by_id,
+        cb1_0.id,
+        cb1_0.auth_profile_id,
+        cb1_0.created_at,
+        cb1_0.email,
+        cb1_0.mobile,
+        cb1_0.name,
+        cb1_0.role,
+        cb1_0.updated_at,
+        vr1_0.customer_id,
+        c1_0.id,
+        c1_0.auth_profile_id,
+        c1_0.created_at,
+        c1_0.email,
+        c1_0.mobile,
+        c1_0.name,
+        c1_0.role,
+        c1_0.updated_at,
+        vr1_0.first_approval_date,
+        fab1_0.id,
+        fab1_0.auth_profile_id,
+        fab1_0.created_at,
+        fab1_0.email,
+        fab1_0.mobile,
+        fab1_0.name,
+        fab1_0.role,
+        fab1_0.updated_at,
+        fo1_0.id,
+        fo1_0.auth_profile_id,
+        fo1_0.created_at,
+        fo1_0.email,
+        fo1_0.mobile,
+        fo1_0.name,
+        fo1_0.role,
+        fo1_0.updated_at,
+        vr1_0.rejection_reason,
+        vr1_0.resubmission_count,
+        vr1_0.second_approval_date,
+        sab1_0.id,
+        sab1_0.auth_profile_id,
+        sab1_0.created_at,
+        sab1_0.email,
+        sab1_0.mobile,
+        sab1_0.name,
+        sab1_0.role,
+        sab1_0.updated_at,
+        so1_0.id,
+        so1_0.auth_profile_id,
+        so1_0.created_at,
+        so1_0.email,
+        so1_0.mobile,
+        so1_0.name,
+        so1_0.role,
+        so1_0.updated_at,
+        vr1_0.status,
+        vr1_0.updated_at 
+    from
+        verification_requests vr1_0 
+    join
+        users cb1_0 
+            on cb1_0.id=vr1_0.created_by_id 
+    join
+        users c1_0 
+            on c1_0.id=vr1_0.customer_id 
+    left join
+        users fab1_0 
+            on fab1_0.id=vr1_0.first_approved_by 
+    left join
+        users fo1_0 
+            on fo1_0.id=vr1_0.first_officer_id 
+    left join
+        users sab1_0 
+            on sab1_0.id=vr1_0.second_approved_by 
+    left join
+        users so1_0 
+            on so1_0.id=vr1_0.second_officer_id 
+    where
+        vr1_0.id=?
+2026-01-12T02:30:59.673+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-2] c.y.k.d.s.i.DocumentServiceImpl          : === UPLOAD PERMISSION CHECK ===
+2026-01-12T02:30:59.673+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-2] c.y.k.d.s.i.DocumentServiceImpl          : User: id=5, role=CUSTOMER
+2026-01-12T02:30:59.673+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-2] c.y.k.d.s.i.DocumentServiceImpl          : Verification: id=1, customer=com.yourcompany.kyc.document.entity.User@73552316
+2026-01-12T02:30:59.673+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-2] c.y.k.d.s.i.DocumentServiceImpl          : Customer from verification: id=5, class=com.yourcompany.kyc.document.entity.User
+2026-01-12T02:30:59.673+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-2] c.y.k.d.s.i.DocumentServiceImpl          : Checking CUSTOMER permission: user.id=5, verification.customer.id=5
+2026-01-12T02:30:59.673+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-2] c.y.k.d.s.i.DocumentServiceImpl          : Are they equal? true
+2026-01-12T02:30:59.673+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-2] c.y.k.d.s.i.DocumentServiceImpl          : Permission GRANTED for customer
+2026-01-12T02:30:59.674+05:30  WARN [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-6] c.y.k.d.e.GlobalExceptionHandler         : ⚠️ Invalid Document State: Cannot upload documents: Verification 1 has status 'IN_REVIEW'. Operation not allowed in this state.
+2026-01-12T02:30:59.674+05:30  WARN [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-6] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.yourcompany.kyc.document.exception.InvalidDocumentStateException: Cannot upload documents: Verification 1 has status 'IN_REVIEW'. Operation not allowed in this state.]
+2026-01-12T02:31:07.233+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-8] c.y.k.d.c.RequestLoggingFilter           : [544d00d7] POST /api/v1/requestor/verification - Started
+2026-01-12T02:31:07.234+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-8] .y.k.d.c.VerificationRequestorController : Creating verification request for customer ID: 5 by requestor ID: 2
+2026-01-12T02:31:07.234+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-8] c.y.k.d.c.RequestLoggingFilter           : [544d00d7] POST /api/v1/requestor/verification - Completed with status 200 in 1ms
+2026-01-12T02:31:07.235+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-5] c.y.k.d.s.i.VerificationServiceImpl      : Creating verification request for customer ID: 5 by requestor ID: 2
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+Hibernate: 
+    select
+        count(vr1_0.id) 
+    from
+        verification_requests vr1_0 
+    join
+        users c1_0 
+            on c1_0.id=vr1_0.customer_id 
+    where
+        c1_0.id=? 
+        and vr1_0.created_at between ? and ?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+Hibernate: 
+    insert 
+    into
+        verification_requests
+        (additional_details, created_at, created_by_id, customer_id, first_approval_date, first_approved_by, first_officer_id, rejection_reason, resubmission_count, second_approval_date, second_approved_by, second_officer_id, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-01-12T02:31:07.241+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-5] c.y.k.d.s.i.VerificationServiceImpl      : Verification request created with ID: 2
+2026-01-12T02:31:07.242+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-4] c.y.k.d.s.i.AuditLogServiceImpl          : Logging audit action: CREATE for verification ID: 2 by user ID: 2
+2026-01-12T02:31:07.242+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-1] c.y.k.d.s.i.NotificationServiceImpl      : Notifying officer 4 about assignment for verification 2
+2026-01-12T02:31:07.242+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-3] c.y.k.d.s.i.NotificationServiceImpl      : Notifying officer 3 about assignment for verification 2
+2026-01-12T02:31:07.242+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-1] c.y.k.d.s.i.NotificationServiceImpl      : Creating notification for user ID: 4
+2026-01-12T02:31:07.242+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-3] c.y.k.d.s.i.NotificationServiceImpl      : Creating notification for user ID: 3
+Hibernate: 
+    insert 
+    into
+        notifications
+        (created_at, is_read, message, sent, subject, user_id, verification_request_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        audit_logs
+        (action_type, created_at, new_status, performed_by, previous_status, remarks, verification_request_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        notifications
+        (created_at, is_read, message, sent, subject, user_id, verification_request_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-01-12T02:31:13.370+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-1] c.y.k.d.c.RequestLoggingFilter           : [6b32c68f] POST /api/v1/verifications/2/documents - Started
+2026-01-12T02:31:13.373+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-1] c.y.k.d.c.DocumentController             : Upload request: user=5, verification=2, files=1
+2026-01-12T02:31:13.373+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-1] c.y.k.d.c.RequestLoggingFilter           : [6b32c68f] POST /api/v1/verifications/2/documents - Completed with status 200 in 3ms
+2026-01-12T02:31:13.374+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-2] c.y.k.d.s.i.DocumentServiceImpl          : Processing upload: user=5, verification=2, files=1
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+Hibernate: 
+    select
+        vr1_0.id,
+        vr1_0.additional_details,
+        vr1_0.created_at,
+        vr1_0.created_by_id,
+        cb1_0.id,
+        cb1_0.auth_profile_id,
+        cb1_0.created_at,
+        cb1_0.email,
+        cb1_0.mobile,
+        cb1_0.name,
+        cb1_0.role,
+        cb1_0.updated_at,
+        vr1_0.customer_id,
+        c1_0.id,
+        c1_0.auth_profile_id,
+        c1_0.created_at,
+        c1_0.email,
+        c1_0.mobile,
+        c1_0.name,
+        c1_0.role,
+        c1_0.updated_at,
+        vr1_0.first_approval_date,
+        fab1_0.id,
+        fab1_0.auth_profile_id,
+        fab1_0.created_at,
+        fab1_0.email,
+        fab1_0.mobile,
+        fab1_0.name,
+        fab1_0.role,
+        fab1_0.updated_at,
+        fo1_0.id,
+        fo1_0.auth_profile_id,
+        fo1_0.created_at,
+        fo1_0.email,
+        fo1_0.mobile,
+        fo1_0.name,
+        fo1_0.role,
+        fo1_0.updated_at,
+        vr1_0.rejection_reason,
+        vr1_0.resubmission_count,
+        vr1_0.second_approval_date,
+        sab1_0.id,
+        sab1_0.auth_profile_id,
+        sab1_0.created_at,
+        sab1_0.email,
+        sab1_0.mobile,
+        sab1_0.name,
+        sab1_0.role,
+        sab1_0.updated_at,
+        so1_0.id,
+        so1_0.auth_profile_id,
+        so1_0.created_at,
+        so1_0.email,
+        so1_0.mobile,
+        so1_0.name,
+        so1_0.role,
+        so1_0.updated_at,
+        vr1_0.status,
+        vr1_0.updated_at 
+    from
+        verification_requests vr1_0 
+    join
+        users cb1_0 
+            on cb1_0.id=vr1_0.created_by_id 
+    join
+        users c1_0 
+            on c1_0.id=vr1_0.customer_id 
+    left join
+        users fab1_0 
+            on fab1_0.id=vr1_0.first_approved_by 
+    left join
+        users fo1_0 
+            on fo1_0.id=vr1_0.first_officer_id 
+    left join
+        users sab1_0 
+            on sab1_0.id=vr1_0.second_approved_by 
+    left join
+        users so1_0 
+            on so1_0.id=vr1_0.second_officer_id 
+    where
+        vr1_0.id=?
+2026-01-12T02:31:13.380+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-2] c.y.k.d.s.i.DocumentServiceImpl          : === UPLOAD PERMISSION CHECK ===
+2026-01-12T02:31:13.380+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-2] c.y.k.d.s.i.DocumentServiceImpl          : User: id=5, role=CUSTOMER
+2026-01-12T02:31:13.380+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-2] c.y.k.d.s.i.DocumentServiceImpl          : Verification: id=2, customer=com.yourcompany.kyc.document.entity.User@23f1d65a
+2026-01-12T02:31:13.380+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-2] c.y.k.d.s.i.DocumentServiceImpl          : Customer from verification: id=5, class=com.yourcompany.kyc.document.entity.User
+2026-01-12T02:31:13.380+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-2] c.y.k.d.s.i.DocumentServiceImpl          : Checking CUSTOMER permission: user.id=5, verification.customer.id=5
+2026-01-12T02:31:13.380+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-2] c.y.k.d.s.i.DocumentServiceImpl          : Are they equal? true
+2026-01-12T02:31:13.380+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-2] c.y.k.d.s.i.DocumentServiceImpl          : Permission GRANTED for customer
+2026-01-12T02:31:13.401+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-2] c.y.k.d.s.i.MinioServiceImpl             : File uploaded successfully to MinIO: 5_2/b471524b-a49e-4314-996d-c19b356b54a0_test-doc.pdf
+Hibernate: 
+    insert 
+    into
+        documents
+        (content_type, document_name, document_type, file_extension, file_size, folder_name, storage_object_name, uploaded_at, uploaded_by, verification_request_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-01-12T02:31:13.408+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-2] c.y.k.d.s.i.DocumentServiceImpl          : Status changed from PENDING to IN_REVIEW for verification 2
+2026-01-12T02:31:13.408+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-2] c.y.k.d.s.i.DocumentServiceImpl          : Successfully uploaded 1 documents for verification 2
+Hibernate: 
+    update
+        verification_requests 
+    set
+        additional_details=?,
+        created_by_id=?,
+        customer_id=?,
+        first_approval_date=?,
+        first_approved_by=?,
+        first_officer_id=?,
+        rejection_reason=?,
+        resubmission_count=?,
+        second_approval_date=?,
+        second_approved_by=?,
+        second_officer_id=?,
+        status=?,
+        updated_at=? 
+    where
+        id=?
+2026-01-12T02:31:13.408+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-3] c.y.k.d.s.i.NotificationServiceImpl      : Notifying officer 3 about document upload for verification 2
+2026-01-12T02:31:13.408+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-5] c.y.k.d.s.i.AuditLogServiceImpl          : Logging audit action: DOCUMENT_UPLOAD for verification ID: 2 by user ID: 5
+2026-01-12T02:31:13.408+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-3] c.y.k.d.s.i.NotificationServiceImpl      : Creating notification for user ID: 3
+Hibernate: 
+    insert 
+    into
+        audit_logs
+        (action_type, created_at, new_status, performed_by, previous_status, remarks, verification_request_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        notifications
+        (created_at, is_read, message, sent, subject, user_id, verification_request_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-01-12T02:31:19.636+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-4] c.y.k.d.c.RequestLoggingFilter           : [9068277b] GET /api/v1/officer/verifications/2/documents/2 - Started
+2026-01-12T02:31:19.637+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-4] c.y.k.d.c.OfficerDocumentController      : Officer 3 requesting document 2 (mode=download) for verification 2
+2026-01-12T02:31:19.638+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-4] c.y.k.d.s.i.DocumentServiceImpl          : Officer 3 downloading document 2
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+Hibernate: 
+    select
+        vr1_0.id,
+        vr1_0.additional_details,
+        vr1_0.created_at,
+        vr1_0.created_by_id,
+        cb1_0.id,
+        cb1_0.auth_profile_id,
+        cb1_0.created_at,
+        cb1_0.email,
+        cb1_0.mobile,
+        cb1_0.name,
+        cb1_0.role,
+        cb1_0.updated_at,
+        vr1_0.customer_id,
+        c1_0.id,
+        c1_0.auth_profile_id,
+        c1_0.created_at,
+        c1_0.email,
+        c1_0.mobile,
+        c1_0.name,
+        c1_0.role,
+        c1_0.updated_at,
+        vr1_0.first_approval_date,
+        fab1_0.id,
+        fab1_0.auth_profile_id,
+        fab1_0.created_at,
+        fab1_0.email,
+        fab1_0.mobile,
+        fab1_0.name,
+        fab1_0.role,
+        fab1_0.updated_at,
+        fo1_0.id,
+        fo1_0.auth_profile_id,
+        fo1_0.created_at,
+        fo1_0.email,
+        fo1_0.mobile,
+        fo1_0.name,
+        fo1_0.role,
+        fo1_0.updated_at,
+        vr1_0.rejection_reason,
+        vr1_0.resubmission_count,
+        vr1_0.second_approval_date,
+        sab1_0.id,
+        sab1_0.auth_profile_id,
+        sab1_0.created_at,
+        sab1_0.email,
+        sab1_0.mobile,
+        sab1_0.name,
+        sab1_0.role,
+        sab1_0.updated_at,
+        so1_0.id,
+        so1_0.auth_profile_id,
+        so1_0.created_at,
+        so1_0.email,
+        so1_0.mobile,
+        so1_0.name,
+        so1_0.role,
+        so1_0.updated_at,
+        vr1_0.status,
+        vr1_0.updated_at 
+    from
+        verification_requests vr1_0 
+    join
+        users cb1_0 
+            on cb1_0.id=vr1_0.created_by_id 
+    join
+        users c1_0 
+            on c1_0.id=vr1_0.customer_id 
+    left join
+        users fab1_0 
+            on fab1_0.id=vr1_0.first_approved_by 
+    left join
+        users fo1_0 
+            on fo1_0.id=vr1_0.first_officer_id 
+    left join
+        users sab1_0 
+            on sab1_0.id=vr1_0.second_approved_by 
+    left join
+        users so1_0 
+            on so1_0.id=vr1_0.second_officer_id 
+    where
+        vr1_0.id=?
+Hibernate: 
+    select
+        d1_0.id,
+        d1_0.content_type,
+        d1_0.document_name,
+        d1_0.document_type,
+        d1_0.file_extension,
+        d1_0.file_size,
+        d1_0.folder_name,
+        d1_0.storage_object_name,
+        d1_0.uploaded_at,
+        d1_0.uploaded_by,
+        d1_0.verification_request_id 
+    from
+        documents d1_0 
+    where
+        d1_0.id=?
+2026-01-12T02:31:19.664+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-4] c.y.k.d.s.i.DocumentServiceImpl          : Document 2 downloaded successfully by officer 3
+2026-01-12T02:31:19.665+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-4] c.y.k.d.c.RequestLoggingFilter           : [9068277b] GET /api/v1/officer/verifications/2/documents/2 - Completed with status 200 in 29ms
+2026-01-12T02:31:35.526+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [   File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-01-12T02:31:35.533+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [       Thread-6] o.s.b.w.e.t.GracefulShutdown             : Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-12T02:31:37.542+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown             : Graceful shutdown complete
+2026-01-12T02:31:37.543+05:30 ERROR [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [o-8080-Acceptor] o.a.t.u.n.Acceptor                       : Socket accept failed
+
+java.nio.channels.AsynchronousCloseException
+	at java.base/java.nio.channels.spi.AbstractInterruptibleChannel.end(AbstractInterruptibleChannel.java:202) ~[?:?]
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.end(ServerSocketChannelImpl.java:376) ~[?:?]
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.accept(ServerSocketChannelImpl.java:399) ~[?:?]
+	at org.apache.tomcat.util.net.NioEndpoint.serverSocketAccept(NioEndpoint.java:537) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.tomcat.util.net.NioEndpoint.serverSocketAccept(NioEndpoint.java:72) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at org.apache.tomcat.util.net.Acceptor.run(Acceptor.java:127) ~[tomcat-embed-core-10.1.47.jar:10.1.47]
+	at java.base/java.lang.Thread.run(Thread.java:840) [?:?]
+
+2026-01-12T02:31:37.568+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [       Thread-6] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-12T02:31:37.572+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [       Thread-6] c.z.h.HikariDataSource                   : KYC-HikariPool - Shutdown initiated...
+2026-01-12T02:31:37.574+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [       Thread-6] c.z.h.HikariDataSource                   : KYC-HikariPool - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.5)
+
+2026-01-12T02:31:42.684+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.ZeaOpcB05KycRaghavApplication    : Starting ZeaOpcB05KycRaghavApplication using Java 17.0.17 with PID 6788 (/Users/raghavb/Desktop/zea-opc-b05-kyc-raghav/target/classes started by raghavb in /Users/raghavb/Desktop/zea-opc-b05-kyc-raghav)
+2026-01-12T02:31:42.684+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.ZeaOpcB05KycRaghavApplication    : The following 1 profile is active: "local"
+2026-01-12T02:31:42.866+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-12T02:31:42.874+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 6 ms. Found 6 JPA repository interfaces.
+2026-01-12T02:31:43.081+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port 8080 (http)
+2026-01-12T02:31:43.081+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2026-01-12T02:31:43.081+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/10.1.47]
+2026-01-12T02:31:43.100+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2026-01-12T02:31:43.100+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 415 ms
+2026-01-12T02:31:43.187+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-12T02:31:43.189+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.h.c.i.RegionFactoryInitiator           : HHH000026: Second-level cache disabled
+2026-01-12T02:31:43.191+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.z.h.HikariDataSource                   : KYC-HikariPool - Starting...
+2026-01-12T02:31:43.228+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.z.h.p.HikariPool                       : KYC-HikariPool - Added connection org.postgresql.jdbc.PgConnection@62264fd9
+2026-01-12T02:31:43.228+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.z.h.HikariDataSource                   : KYC-HikariPool - Start completed.
+2026-01-12T02:31:43.231+05:30  WARN [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.h.o.deprecation                        : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-12T02:31:43.231+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.h.o.c.pooling                          : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (KYC-HikariPool)']
+	Database driver: undefined/unknown
+	Database version: 18.1
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-12T02:31:43.237+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-12T02:31:43.308+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: 
+    set client_min_messages = WARNING
+Hibernate: 
+    alter table if exists audit_logs 
+       drop constraint if exists FKonjalmr7kf8970g8gu7ymueer
+Hibernate: 
+    alter table if exists audit_logs 
+       drop constraint if exists FKf2ys6m656lq6fc3oabtem79tf
+Hibernate: 
+    alter table if exists documents 
+       drop constraint if exists FK1ugacya4ssi0ilf8a9tjycgs6
+Hibernate: 
+    alter table if exists documents 
+       drop constraint if exists FKjil9pdik8o8ux9i24cq87q8yq
+Hibernate: 
+    alter table if exists notifications 
+       drop constraint if exists FK9y21adhxn0ayjhfocscqox7bh
+Hibernate: 
+    alter table if exists notifications 
+       drop constraint if exists FK1h762etdt3hyr179rtbe9e1dy
+Hibernate: 
+    alter table if exists verification_comments 
+       drop constraint if exists FKpyj4g79s594u2oefynclgs58m
+Hibernate: 
+    alter table if exists verification_comments 
+       drop constraint if exists FKk7owp7oannmnvijna2mojoryd
+Hibernate: 
+    alter table if exists verification_requests 
+       drop constraint if exists FKfg7svucv1bau4ebql08416fkq
+Hibernate: 
+    alter table if exists verification_requests 
+       drop constraint if exists FKjlwplj63oujukovjmuh4ghraa
+Hibernate: 
+    alter table if exists verification_requests 
+       drop constraint if exists FKh5s038y1fw9jhsg9io5391y3d
+Hibernate: 
+    alter table if exists verification_requests 
+       drop constraint if exists FKgec4yh8rpqsxc4x86wgecxyfd
+Hibernate: 
+    alter table if exists verification_requests 
+       drop constraint if exists FKc3ceyu9gjwhxrsipnqekgltnq
+Hibernate: 
+    alter table if exists verification_requests 
+       drop constraint if exists FKiox877j9vw2p01gn068rsnk32
+Hibernate: 
+    drop table if exists audit_logs cascade
+Hibernate: 
+    drop table if exists documents cascade
+Hibernate: 
+    drop table if exists notifications cascade
+Hibernate: 
+    drop table if exists users cascade
+Hibernate: 
+    drop table if exists verification_comments cascade
+Hibernate: 
+    drop table if exists verification_requests cascade
+Hibernate: 
+    create table audit_logs (
+        created_at timestamp(6) not null,
+        id bigint generated by default as identity,
+        performed_by bigint not null,
+        verification_request_id bigint not null,
+        action_type varchar(255) not null,
+        new_status varchar(255),
+        previous_status varchar(255),
+        remarks TEXT,
+        primary key (id)
+    )
+Hibernate: 
+    create table documents (
+        file_size bigint,
+        id bigint generated by default as identity,
+        uploaded_at timestamp(6) not null,
+        uploaded_by bigint not null,
+        verification_request_id bigint not null,
+        document_type varchar(50) not null check (document_type in ('AADHAAR','PAN','PASSPORT','DRIVING_LICENSE','VOTER_ID','OTHER')),
+        file_extension varchar(50),
+        content_type varchar(100),
+        document_name varchar(255) not null,
+        folder_name varchar(255),
+        storage_object_name varchar(255),
+        primary key (id)
+    )
+Hibernate: 
+    create table notifications (
+        is_read boolean,
+        sent boolean,
+        created_at timestamp(6) not null,
+        id bigint generated by default as identity,
+        user_id bigint not null,
+        verification_request_id bigint,
+        message TEXT not null,
+        subject varchar(255),
+        primary key (id)
+    )
+Hibernate: 
+    create table users (
+        created_at timestamp(6),
+        id bigint generated by default as identity,
+        updated_at timestamp(6),
+        role varchar(50) not null check (role in ('CUSTOMER','VERIFICATION_OFFICER','VERIFICATION_REQUESTOR','ADMIN')),
+        name varchar(100) not null,
+        auth_profile_id varchar(255) unique,
+        email varchar(255) not null unique,
+        mobile varchar(255) unique,
+        primary key (id)
+    )
+Hibernate: 
+    create table verification_comments (
+        commented_by bigint not null,
+        created_at timestamp(6) not null,
+        id bigint generated by default as identity,
+        updated_at timestamp(6),
+        verification_request_id bigint not null,
+        comment_text TEXT not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table verification_requests (
+        resubmission_count integer not null,
+        created_at timestamp(6) not null,
+        created_by_id bigint not null,
+        customer_id bigint not null,
+        first_approval_date timestamp(6),
+        first_approved_by bigint,
+        first_officer_id bigint,
+        id bigint generated by default as identity,
+        second_approval_date timestamp(6),
+        second_approved_by bigint,
+        second_officer_id bigint,
+        updated_at timestamp(6),
+        status varchar(50) not null check (status in ('PENDING','IN_REVIEW','FIRST_APPROVED','APPROVED','REJECTED','RESUBMIT')),
+        additional_details TEXT,
+        rejection_reason TEXT,
+        primary key (id)
+    )
+Hibernate: 
+    alter table if exists audit_logs 
+       add constraint FKonjalmr7kf8970g8gu7ymueer 
+       foreign key (performed_by) 
+       references users
+Hibernate: 
+    alter table if exists audit_logs 
+       add constraint FKf2ys6m656lq6fc3oabtem79tf 
+       foreign key (verification_request_id) 
+       references verification_requests
+Hibernate: 
+    alter table if exists documents 
+       add constraint FK1ugacya4ssi0ilf8a9tjycgs6 
+       foreign key (uploaded_by) 
+       references users
+Hibernate: 
+    alter table if exists documents 
+       add constraint FKjil9pdik8o8ux9i24cq87q8yq 
+       foreign key (verification_request_id) 
+       references verification_requests
+Hibernate: 
+    alter table if exists notifications 
+       add constraint FK9y21adhxn0ayjhfocscqox7bh 
+       foreign key (user_id) 
+       references users
+Hibernate: 
+    alter table if exists notifications 
+       add constraint FK1h762etdt3hyr179rtbe9e1dy 
+       foreign key (verification_request_id) 
+       references verification_requests
+Hibernate: 
+    alter table if exists verification_comments 
+       add constraint FKpyj4g79s594u2oefynclgs58m 
+       foreign key (commented_by) 
+       references users
+Hibernate: 
+    alter table if exists verification_comments 
+       add constraint FKk7owp7oannmnvijna2mojoryd 
+       foreign key (verification_request_id) 
+       references verification_requests
+Hibernate: 
+    alter table if exists verification_requests 
+       add constraint FKfg7svucv1bau4ebql08416fkq 
+       foreign key (created_by_id) 
+       references users
+Hibernate: 
+    alter table if exists verification_requests 
+       add constraint FKjlwplj63oujukovjmuh4ghraa 
+       foreign key (customer_id) 
+       references users
+Hibernate: 
+    alter table if exists verification_requests 
+       add constraint FKh5s038y1fw9jhsg9io5391y3d 
+       foreign key (first_approved_by) 
+       references users
+Hibernate: 
+    alter table if exists verification_requests 
+       add constraint FKgec4yh8rpqsxc4x86wgecxyfd 
+       foreign key (first_officer_id) 
+       references users
+Hibernate: 
+    alter table if exists verification_requests 
+       add constraint FKc3ceyu9gjwhxrsipnqekgltnq 
+       foreign key (second_approved_by) 
+       references users
+Hibernate: 
+    alter table if exists verification_requests 
+       add constraint FKiox877j9vw2p01gn068rsnk32 
+       foreign key (second_officer_id) 
+       references users
+2026-01-12T02:31:43.557+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-12T02:31:43.702+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.MinioConfig                    : Initializing MinIO client with URL: http://localhost:9000
+2026-01-12T02:31:43.713+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.s.i.MinioServiceImpl             : MinIO bucket already exists: my-bucket
+2026-01-12T02:31:43.723+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.u.DocumentEncryptionUtil         : Document encryption initialized with AES-256-GCM
+2026-01-12T02:31:44.091+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-01-12T02:31:44.095+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.s.b.a.e.w.EndpointLinksResolver        : Exposing 4 endpoints beneath base path '/actuator'
+2026-01-12T02:31:44.120+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port 8080 (http) with context path '/'
+2026-01-12T02:31:44.128+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.ZeaOpcB05KycRaghavApplication    : Started ZeaOpcB05KycRaghavApplication in 6.489 seconds (process running for 150.046)
+2026-01-12T02:31:44.129+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : === Loading initial test data ===
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.auth_profile_id=?
+Hibernate: 
+    insert 
+    into
+        users
+        (auth_profile_id, created_at, email, mobile, name, role, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-01-12T02:31:44.150+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : Admin user created/exists with ID: 1
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.auth_profile_id=?
+Hibernate: 
+    insert 
+    into
+        users
+        (auth_profile_id, created_at, email, mobile, name, role, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-01-12T02:31:44.154+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : Verification Requestor created/exists with ID: 2
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.auth_profile_id=?
+Hibernate: 
+    insert 
+    into
+        users
+        (auth_profile_id, created_at, email, mobile, name, role, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-01-12T02:31:44.158+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : Verification Officer 1 created/exists with ID: 3
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.auth_profile_id=?
+Hibernate: 
+    insert 
+    into
+        users
+        (auth_profile_id, created_at, email, mobile, name, role, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-01-12T02:31:44.161+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : Verification Officer 2 created/exists with ID: 4
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.auth_profile_id=?
+Hibernate: 
+    insert 
+    into
+        users
+        (auth_profile_id, created_at, email, mobile, name, role, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-01-12T02:31:44.165+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : Customer 1 created/exists with ID: 5
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.auth_profile_id=?
+Hibernate: 
+    insert 
+    into
+        users
+        (auth_profile_id, created_at, email, mobile, name, role, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-01-12T02:31:44.170+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : Customer 2 created/exists with ID: 6
+2026-01-12T02:31:44.170+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : === Test data loading complete ===
+2026-01-12T02:31:44.170+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : 
+2026-01-12T02:31:44.170+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : === TEST USER IDs ===
+2026-01-12T02:31:44.170+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : Admin ID: 1
+2026-01-12T02:31:44.170+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : Requestor ID: 2
+2026-01-12T02:31:44.170+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : Officer 1 ID: 3
+2026-01-12T02:31:44.170+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : Officer 2 ID: 4
+2026-01-12T02:31:44.170+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : Customer 1 ID: 5
+2026-01-12T02:31:44.170+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : Customer 2 ID: 6
+2026-01-12T02:31:44.170+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : =====================
+2026-01-12T02:31:44.170+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : 
+2026-01-12T02:31:44.170+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] c.y.k.d.c.DataLoader                     : Swagger UI available at: http://localhost:8080/api/v1/ui
+2026-01-12T02:31:44.171+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [  restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-01-12T02:32:06.669+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-1] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-12T02:32:06.669+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2026-01-12T02:32:06.672+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Completed initialization in 3 ms
+2026-01-12T02:32:06.673+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-1] c.y.k.d.c.RequestLoggingFilter           : [05650238] GET /api/v1/requestor/verifications - Started
+2026-01-12T02:32:06.676+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-1] .y.k.d.c.VerificationRequestorController : Getting all verifications
+2026-01-12T02:32:06.678+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-1] c.y.k.d.c.RequestLoggingFilter           : [05650238] GET /api/v1/requestor/verifications - Completed with status 200 in 5ms
+Hibernate: 
+    select
+        vr1_0.id,
+        vr1_0.additional_details,
+        vr1_0.created_at,
+        vr1_0.created_by_id,
+        vr1_0.customer_id,
+        vr1_0.first_approval_date,
+        vr1_0.first_approved_by,
+        vr1_0.first_officer_id,
+        vr1_0.rejection_reason,
+        vr1_0.resubmission_count,
+        vr1_0.second_approval_date,
+        vr1_0.second_approved_by,
+        vr1_0.second_officer_id,
+        vr1_0.status,
+        vr1_0.updated_at 
+    from
+        verification_requests vr1_0
+2026-01-12T02:32:44.161+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-3] c.y.k.d.c.RequestLoggingFilter           : [ed6baff2] GET /api/v1/requestor/verifications - Started
+2026-01-12T02:32:44.162+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-3] .y.k.d.c.VerificationRequestorController : Getting all verifications
+2026-01-12T02:32:44.162+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-3] c.y.k.d.c.RequestLoggingFilter           : [ed6baff2] GET /api/v1/requestor/verifications - Completed with status 200 in 1ms
+Hibernate: 
+    select
+        vr1_0.id,
+        vr1_0.additional_details,
+        vr1_0.created_at,
+        vr1_0.created_by_id,
+        vr1_0.customer_id,
+        vr1_0.first_approval_date,
+        vr1_0.first_approved_by,
+        vr1_0.first_officer_id,
+        vr1_0.rejection_reason,
+        vr1_0.resubmission_count,
+        vr1_0.second_approval_date,
+        vr1_0.second_approved_by,
+        vr1_0.second_officer_id,
+        vr1_0.status,
+        vr1_0.updated_at 
+    from
+        verification_requests vr1_0
+2026-01-12T02:32:54.690+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-5] c.y.k.d.c.RequestLoggingFilter           : [1ac674a2] GET /api/v1/admin/users - Started
+2026-01-12T02:32:54.691+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-5] c.y.k.d.c.AdminController                : Getting all users
+2026-01-12T02:32:54.692+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-5] c.y.k.d.c.RequestLoggingFilter           : [1ac674a2] GET /api/v1/admin/users - Completed with status 200 in 2ms
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0
+2026-01-12T02:33:36.160+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-8] c.y.k.d.c.RequestLoggingFilter           : [ca8ae34e] POST /api/v1/requestor/verification - Started
+2026-01-12T02:33:36.169+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-8] .y.k.d.c.VerificationRequestorController : Creating verification request for customer ID: 5 by requestor ID: 2
+2026-01-12T02:33:36.170+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-8] c.y.k.d.c.RequestLoggingFilter           : [ca8ae34e] POST /api/v1/requestor/verification - Completed with status 200 in 10ms
+2026-01-12T02:33:36.170+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-4] c.y.k.d.s.i.VerificationServiceImpl      : Creating verification request for customer ID: 5 by requestor ID: 2
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+Hibernate: 
+    select
+        count(vr1_0.id) 
+    from
+        verification_requests vr1_0 
+    join
+        users c1_0 
+            on c1_0.id=vr1_0.customer_id 
+    where
+        c1_0.id=? 
+        and vr1_0.created_at between ? and ?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+Hibernate: 
+    insert 
+    into
+        verification_requests
+        (additional_details, created_at, created_by_id, customer_id, first_approval_date, first_approved_by, first_officer_id, rejection_reason, resubmission_count, second_approval_date, second_approved_by, second_officer_id, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-01-12T02:33:36.181+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-4] c.y.k.d.s.i.VerificationServiceImpl      : Verification request created with ID: 1
+2026-01-12T02:33:36.182+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-1] c.y.k.d.s.i.NotificationServiceImpl      : Notifying officer 3 about assignment for verification 1
+2026-01-12T02:33:36.182+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-5] c.y.k.d.s.i.AuditLogServiceImpl          : Logging audit action: CREATE for verification ID: 1 by user ID: 2
+2026-01-12T02:33:36.182+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-1] c.y.k.d.s.i.NotificationServiceImpl      : Creating notification for user ID: 3
+2026-01-12T02:33:36.182+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-2] c.y.k.d.s.i.NotificationServiceImpl      : Notifying officer 4 about assignment for verification 1
+2026-01-12T02:33:36.182+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-2] c.y.k.d.s.i.NotificationServiceImpl      : Creating notification for user ID: 4
+Hibernate: 
+    insert 
+    into
+        notifications
+        (created_at, is_read, message, sent, subject, user_id, verification_request_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        notifications
+        (created_at, is_read, message, sent, subject, user_id, verification_request_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        audit_logs
+        (action_type, created_at, new_status, performed_by, previous_status, remarks, verification_request_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-01-12T02:33:57.876+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-1] c.y.k.d.c.RequestLoggingFilter           : [1e19f2c0] POST /api/v1/verifications/1/documents - Started
+2026-01-12T02:33:57.885+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-1] c.y.k.d.c.DocumentController             : Upload request: user=5, verification=1, files=1
+2026-01-12T02:33:57.886+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-1] c.y.k.d.c.RequestLoggingFilter           : [1e19f2c0] POST /api/v1/verifications/1/documents - Completed with status 200 in 10ms
+2026-01-12T02:33:57.886+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-3] c.y.k.d.s.i.DocumentServiceImpl          : Processing upload: user=5, verification=1, files=1
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+Hibernate: 
+    select
+        vr1_0.id,
+        vr1_0.additional_details,
+        vr1_0.created_at,
+        vr1_0.created_by_id,
+        cb1_0.id,
+        cb1_0.auth_profile_id,
+        cb1_0.created_at,
+        cb1_0.email,
+        cb1_0.mobile,
+        cb1_0.name,
+        cb1_0.role,
+        cb1_0.updated_at,
+        vr1_0.customer_id,
+        c1_0.id,
+        c1_0.auth_profile_id,
+        c1_0.created_at,
+        c1_0.email,
+        c1_0.mobile,
+        c1_0.name,
+        c1_0.role,
+        c1_0.updated_at,
+        vr1_0.first_approval_date,
+        fab1_0.id,
+        fab1_0.auth_profile_id,
+        fab1_0.created_at,
+        fab1_0.email,
+        fab1_0.mobile,
+        fab1_0.name,
+        fab1_0.role,
+        fab1_0.updated_at,
+        fo1_0.id,
+        fo1_0.auth_profile_id,
+        fo1_0.created_at,
+        fo1_0.email,
+        fo1_0.mobile,
+        fo1_0.name,
+        fo1_0.role,
+        fo1_0.updated_at,
+        vr1_0.rejection_reason,
+        vr1_0.resubmission_count,
+        vr1_0.second_approval_date,
+        sab1_0.id,
+        sab1_0.auth_profile_id,
+        sab1_0.created_at,
+        sab1_0.email,
+        sab1_0.mobile,
+        sab1_0.name,
+        sab1_0.role,
+        sab1_0.updated_at,
+        so1_0.id,
+        so1_0.auth_profile_id,
+        so1_0.created_at,
+        so1_0.email,
+        so1_0.mobile,
+        so1_0.name,
+        so1_0.role,
+        so1_0.updated_at,
+        vr1_0.status,
+        vr1_0.updated_at 
+    from
+        verification_requests vr1_0 
+    join
+        users cb1_0 
+            on cb1_0.id=vr1_0.created_by_id 
+    join
+        users c1_0 
+            on c1_0.id=vr1_0.customer_id 
+    left join
+        users fab1_0 
+            on fab1_0.id=vr1_0.first_approved_by 
+    left join
+        users fo1_0 
+            on fo1_0.id=vr1_0.first_officer_id 
+    left join
+        users sab1_0 
+            on sab1_0.id=vr1_0.second_approved_by 
+    left join
+        users so1_0 
+            on so1_0.id=vr1_0.second_officer_id 
+    where
+        vr1_0.id=?
+2026-01-12T02:33:57.893+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-3] c.y.k.d.s.i.DocumentServiceImpl          : === UPLOAD PERMISSION CHECK ===
+2026-01-12T02:33:57.893+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-3] c.y.k.d.s.i.DocumentServiceImpl          : User: id=5, role=CUSTOMER
+2026-01-12T02:33:57.893+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-3] c.y.k.d.s.i.DocumentServiceImpl          : Verification: id=1, customer=com.yourcompany.kyc.document.entity.User@fa79c3f
+2026-01-12T02:33:57.893+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-3] c.y.k.d.s.i.DocumentServiceImpl          : Customer from verification: id=5, class=com.yourcompany.kyc.document.entity.User
+2026-01-12T02:33:57.893+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-3] c.y.k.d.s.i.DocumentServiceImpl          : Checking CUSTOMER permission: user.id=5, verification.customer.id=5
+2026-01-12T02:33:57.893+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-3] c.y.k.d.s.i.DocumentServiceImpl          : Are they equal? true
+2026-01-12T02:33:57.893+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-3] c.y.k.d.s.i.DocumentServiceImpl          : Permission GRANTED for customer
+2026-01-12T02:33:57.913+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-3] c.y.k.d.s.i.MinioServiceImpl             : File uploaded successfully to MinIO: 5_1/013d3528-ce5d-4411-84ea-6a1be2779b11_AADHAR.png
+Hibernate: 
+    insert 
+    into
+        documents
+        (content_type, document_name, document_type, file_extension, file_size, folder_name, storage_object_name, uploaded_at, uploaded_by, verification_request_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-01-12T02:33:57.917+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-3] c.y.k.d.s.i.DocumentServiceImpl          : Status changed from PENDING to IN_REVIEW for verification 1
+2026-01-12T02:33:57.918+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-4] c.y.k.d.s.i.AuditLogServiceImpl          : Logging audit action: DOCUMENT_UPLOAD for verification ID: 1 by user ID: 5
+2026-01-12T02:33:57.918+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-1] c.y.k.d.s.i.NotificationServiceImpl      : Notifying officer 3 about document upload for verification 1
+2026-01-12T02:33:57.918+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-1] c.y.k.d.s.i.NotificationServiceImpl      : Creating notification for user ID: 3
+Hibernate: 
+    insert 
+    into
+        audit_logs
+        (action_type, created_at, new_status, performed_by, previous_status, remarks, verification_request_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        notifications
+        (created_at, is_read, message, sent, subject, user_id, verification_request_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-01-12T02:33:57.919+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-3] c.y.k.d.s.i.DocumentServiceImpl          : Successfully uploaded 1 documents for verification 1
+Hibernate: 
+    update
+        verification_requests 
+    set
+        additional_details=?,
+        created_by_id=?,
+        customer_id=?,
+        first_approval_date=?,
+        first_approved_by=?,
+        first_officer_id=?,
+        rejection_reason=?,
+        resubmission_count=?,
+        second_approval_date=?,
+        second_approved_by=?,
+        second_officer_id=?,
+        status=?,
+        updated_at=? 
+    where
+        id=?
+2026-01-12T02:34:15.092+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-4] c.y.k.d.c.RequestLoggingFilter           : [b534b915] GET /api/v1/officer/verifications/1/documents/1 - Started
+2026-01-12T02:34:15.093+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-4] c.y.k.d.c.OfficerDocumentController      : Officer 2 requesting document 1 (mode=view) for verification 1
+2026-01-12T02:34:15.094+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-4] c.y.k.d.c.RequestLoggingFilter           : [b534b915] GET /api/v1/officer/verifications/1/documents/1 - Completed with status 200 in 2ms
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+Hibernate: 
+    select
+        vr1_0.id,
+        vr1_0.additional_details,
+        vr1_0.created_at,
+        vr1_0.created_by_id,
+        cb1_0.id,
+        cb1_0.auth_profile_id,
+        cb1_0.created_at,
+        cb1_0.email,
+        cb1_0.mobile,
+        cb1_0.name,
+        cb1_0.role,
+        cb1_0.updated_at,
+        vr1_0.customer_id,
+        c1_0.id,
+        c1_0.auth_profile_id,
+        c1_0.created_at,
+        c1_0.email,
+        c1_0.mobile,
+        c1_0.name,
+        c1_0.role,
+        c1_0.updated_at,
+        vr1_0.first_approval_date,
+        fab1_0.id,
+        fab1_0.auth_profile_id,
+        fab1_0.created_at,
+        fab1_0.email,
+        fab1_0.mobile,
+        fab1_0.name,
+        fab1_0.role,
+        fab1_0.updated_at,
+        fo1_0.id,
+        fo1_0.auth_profile_id,
+        fo1_0.created_at,
+        fo1_0.email,
+        fo1_0.mobile,
+        fo1_0.name,
+        fo1_0.role,
+        fo1_0.updated_at,
+        vr1_0.rejection_reason,
+        vr1_0.resubmission_count,
+        vr1_0.second_approval_date,
+        sab1_0.id,
+        sab1_0.auth_profile_id,
+        sab1_0.created_at,
+        sab1_0.email,
+        sab1_0.mobile,
+        sab1_0.name,
+        sab1_0.role,
+        sab1_0.updated_at,
+        so1_0.id,
+        so1_0.auth_profile_id,
+        so1_0.created_at,
+        so1_0.email,
+        so1_0.mobile,
+        so1_0.name,
+        so1_0.role,
+        so1_0.updated_at,
+        vr1_0.status,
+        vr1_0.updated_at 
+    from
+        verification_requests vr1_0 
+    join
+        users cb1_0 
+            on cb1_0.id=vr1_0.created_by_id 
+    join
+        users c1_0 
+            on c1_0.id=vr1_0.customer_id 
+    left join
+        users fab1_0 
+            on fab1_0.id=vr1_0.first_approved_by 
+    left join
+        users fo1_0 
+            on fo1_0.id=vr1_0.first_officer_id 
+    left join
+        users sab1_0 
+            on sab1_0.id=vr1_0.second_approved_by 
+    left join
+        users so1_0 
+            on so1_0.id=vr1_0.second_officer_id 
+    where
+        vr1_0.id=?
+2026-01-12T02:34:15.104+05:30  WARN [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-5] c.y.k.d.e.GlobalExceptionHandler         : 🔒 Document Access Denied: Access denied to document null for user 2: Only VERIFICATION_OFFICER role can access this endpoint
+2026-01-12T02:34:15.105+05:30  WARN [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-5] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.yourcompany.kyc.document.exception.DocumentAccessDeniedException: Access denied to document null for user 2: Only VERIFICATION_OFFICER role can access this endpoint]
+2026-01-12T02:34:26.953+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-7] c.y.k.d.c.RequestLoggingFilter           : [c229b65a] GET /api/v1/officer/verifications/1/documents/1 - Started
+2026-01-12T02:34:26.954+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-7] c.y.k.d.c.OfficerDocumentController      : Officer 3 requesting document 1 (mode=view) for verification 1
+2026-01-12T02:34:26.955+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [nio-8080-exec-7] c.y.k.d.c.RequestLoggingFilter           : [c229b65a] GET /api/v1/officer/verifications/1/documents/1 - Completed with status 200 in 2ms
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+Hibernate: 
+    select
+        vr1_0.id,
+        vr1_0.additional_details,
+        vr1_0.created_at,
+        vr1_0.created_by_id,
+        cb1_0.id,
+        cb1_0.auth_profile_id,
+        cb1_0.created_at,
+        cb1_0.email,
+        cb1_0.mobile,
+        cb1_0.name,
+        cb1_0.role,
+        cb1_0.updated_at,
+        vr1_0.customer_id,
+        c1_0.id,
+        c1_0.auth_profile_id,
+        c1_0.created_at,
+        c1_0.email,
+        c1_0.mobile,
+        c1_0.name,
+        c1_0.role,
+        c1_0.updated_at,
+        vr1_0.first_approval_date,
+        fab1_0.id,
+        fab1_0.auth_profile_id,
+        fab1_0.created_at,
+        fab1_0.email,
+        fab1_0.mobile,
+        fab1_0.name,
+        fab1_0.role,
+        fab1_0.updated_at,
+        fo1_0.id,
+        fo1_0.auth_profile_id,
+        fo1_0.created_at,
+        fo1_0.email,
+        fo1_0.mobile,
+        fo1_0.name,
+        fo1_0.role,
+        fo1_0.updated_at,
+        vr1_0.rejection_reason,
+        vr1_0.resubmission_count,
+        vr1_0.second_approval_date,
+        sab1_0.id,
+        sab1_0.auth_profile_id,
+        sab1_0.created_at,
+        sab1_0.email,
+        sab1_0.mobile,
+        sab1_0.name,
+        sab1_0.role,
+        sab1_0.updated_at,
+        so1_0.id,
+        so1_0.auth_profile_id,
+        so1_0.created_at,
+        so1_0.email,
+        so1_0.mobile,
+        so1_0.name,
+        so1_0.role,
+        so1_0.updated_at,
+        vr1_0.status,
+        vr1_0.updated_at 
+    from
+        verification_requests vr1_0 
+    join
+        users cb1_0 
+            on cb1_0.id=vr1_0.created_by_id 
+    join
+        users c1_0 
+            on c1_0.id=vr1_0.customer_id 
+    left join
+        users fab1_0 
+            on fab1_0.id=vr1_0.first_approved_by 
+    left join
+        users fo1_0 
+            on fo1_0.id=vr1_0.first_officer_id 
+    left join
+        users sab1_0 
+            on sab1_0.id=vr1_0.second_approved_by 
+    left join
+        users so1_0 
+            on so1_0.id=vr1_0.second_officer_id 
+    where
+        vr1_0.id=?
+Hibernate: 
+    select
+        d1_0.id,
+        d1_0.content_type,
+        d1_0.document_name,
+        d1_0.document_type,
+        d1_0.file_extension,
+        d1_0.file_size,
+        d1_0.folder_name,
+        d1_0.storage_object_name,
+        d1_0.uploaded_at,
+        d1_0.uploaded_by,
+        d1_0.verification_request_id 
+    from
+        documents d1_0 
+    where
+        d1_0.id=?
+2026-01-12T02:34:32.954+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [io-8080-exec-10] c.y.k.d.c.RequestLoggingFilter           : [ea609967] GET /api/v1/officer/verifications/1/documents/1 - Started
+2026-01-12T02:34:32.956+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [io-8080-exec-10] c.y.k.d.c.OfficerDocumentController      : Officer 3 requesting document 1 (mode=download) for verification 1
+2026-01-12T02:34:32.957+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-1] c.y.k.d.s.i.DocumentServiceImpl          : Officer 3 downloading document 1
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.auth_profile_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.mobile,
+        u1_0.name,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+Hibernate: 
+    select
+        vr1_0.id,
+        vr1_0.additional_details,
+        vr1_0.created_at,
+        vr1_0.created_by_id,
+        cb1_0.id,
+        cb1_0.auth_profile_id,
+        cb1_0.created_at,
+        cb1_0.email,
+        cb1_0.mobile,
+        cb1_0.name,
+        cb1_0.role,
+        cb1_0.updated_at,
+        vr1_0.customer_id,
+        c1_0.id,
+        c1_0.auth_profile_id,
+        c1_0.created_at,
+        c1_0.email,
+        c1_0.mobile,
+        c1_0.name,
+        c1_0.role,
+        c1_0.updated_at,
+        vr1_0.first_approval_date,
+        fab1_0.id,
+        fab1_0.auth_profile_id,
+        fab1_0.created_at,
+        fab1_0.email,
+        fab1_0.mobile,
+        fab1_0.name,
+        fab1_0.role,
+        fab1_0.updated_at,
+        fo1_0.id,
+        fo1_0.auth_profile_id,
+        fo1_0.created_at,
+        fo1_0.email,
+        fo1_0.mobile,
+        fo1_0.name,
+        fo1_0.role,
+        fo1_0.updated_at,
+        vr1_0.rejection_reason,
+        vr1_0.resubmission_count,
+        vr1_0.second_approval_date,
+        sab1_0.id,
+        sab1_0.auth_profile_id,
+        sab1_0.created_at,
+        sab1_0.email,
+        sab1_0.mobile,
+        sab1_0.name,
+        sab1_0.role,
+        sab1_0.updated_at,
+        so1_0.id,
+        so1_0.auth_profile_id,
+        so1_0.created_at,
+        so1_0.email,
+        so1_0.mobile,
+        so1_0.name,
+        so1_0.role,
+        so1_0.updated_at,
+        vr1_0.status,
+        vr1_0.updated_at 
+    from
+        verification_requests vr1_0 
+    join
+        users cb1_0 
+            on cb1_0.id=vr1_0.created_by_id 
+    join
+        users c1_0 
+            on c1_0.id=vr1_0.customer_id 
+    left join
+        users fab1_0 
+            on fab1_0.id=vr1_0.first_approved_by 
+    left join
+        users fo1_0 
+            on fo1_0.id=vr1_0.first_officer_id 
+    left join
+        users sab1_0 
+            on sab1_0.id=vr1_0.second_approved_by 
+    left join
+        users so1_0 
+            on so1_0.id=vr1_0.second_officer_id 
+    where
+        vr1_0.id=?
+Hibernate: 
+    select
+        d1_0.id,
+        d1_0.content_type,
+        d1_0.document_name,
+        d1_0.document_type,
+        d1_0.file_extension,
+        d1_0.file_size,
+        d1_0.folder_name,
+        d1_0.storage_object_name,
+        d1_0.uploaded_at,
+        d1_0.uploaded_by,
+        d1_0.verification_request_id 
+    from
+        documents d1_0 
+    where
+        d1_0.id=?
+2026-01-12T02:34:32.976+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [    KYC-Async-1] c.y.k.d.s.i.DocumentServiceImpl          : Document 1 downloaded successfully by officer 3
+2026-01-12T02:34:32.977+05:30  INFO [zea-opc-b05-kyc-raghav,,] 6788 --- [zea-opc-b05-kyc-raghav] [io-8080-exec-10] c.y.k.d.c.RequestLoggingFilter           : [ea609967] GET /api/v1/officer/verifications/1/documents/1 - Completed with status 200 in 23ms

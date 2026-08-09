@@ -1,0 +1,100 @@
+server:
+  port: ${SERVER_PORT:8080}
+atropos:
+  publish:
+    mode: KINESIS
+  default:
+    topic: raghavkyctopic
+
+
+spring:
+  application:
+    name: zea-opc-b05-kyc-raghav
+  profiles:
+    active: ${environmentName:local}
+  main:
+    web-application-type: servlet
+  
+  # PostgreSQL Database
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5433/kycdb}
+    driver-class-name: org.postgresql.Driver
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:postgres}
+    hikari:
+      minimum-idle: 5
+      maximum-pool-size: 20
+      idle-timeout: 300000
+      pool-name: KYC-HikariPool
+      max-lifetime: 1200000
+      connection-timeout: 30000
+  flyway:
+    enabled: false
+  
+  # JPA/Hibernate
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: create
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+    open-in-view: false
+
+# MinIO Configuration
+minio:
+  # url: ${MINIO_URL:http://localhost:9000}
+  url: ${MINIO_URL:http://minio-service.minio.svc.cluster.local:9000}
+  access-key: ${MINIO_ACCESS_KEY:minioadmin}
+  secret-key: ${MINIO_SECRET_KEY:minioadmin}
+  bucket-name: ${MINIO_BUCKET:my-bucket}
+  connect-timeout: 10000
+  write-timeout: 60000
+  read-timeout: 10000
+
+# Document Encryption Configuration
+# IMPORTANT: This key must remain constant across restarts to decrypt existing documents
+# In production, use a secure key management service (e.g., HashiCorp Vault, AWS KMS)
+document:
+  encryption:
+    key: ${DOCUMENT_ENCRYPTION_KEY:KYC-AES256-SecureKey-ForDev32!}
+
+# Expose health at /health
+management:
+  server:
+    port: 8080
+  endpoints:
+    web:
+      base-path: /actuator/
+      path-mapping:
+        health: health
+      exposure:
+        include: health,info,metrics,prometheus
+  endpoint:
+    health:
+      probes:
+        enabled: true
+      show-details: when-authorized
+      show-components: when-authorized
+  health:
+    livenessState:
+      enabled: true
+    readinessState:
+      enabled: true
+    db:
+      enabled: true
+    diskSpace:
+      enabled: true
+
+# Swagger/OpenAPI Configuration
+springdoc:
+  api-docs:
+    enabled: true
+    path: /v3/api-docs
+  swagger-ui:
+    enabled: true
+    path: /swagger-ui.html
+    operationsSorter: method
+    tagsSorter: alpha
+  show-actuator: false
